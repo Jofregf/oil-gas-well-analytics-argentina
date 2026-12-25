@@ -1,0 +1,12 @@
+paso,descripcion,filas_afectadas
+2,"Clave pozo-mes repetida (revisada, no hay)",0
+3,Filas con producción negativa (marcadas),3
+4,"Ceros sospechosos nivel alto (extracción efectiva, tef>0, sin producción)",1666
+4,"Ceros sospechosos nivel medio (otros estados, tef>0, sin producción)",434
+5,tef = 0 con producción > 0 (marcadas),423
+6,Filas de pozos sin producción en toda su historia (marcadas),13283
+7,Filas sin estado/tipo de pozo/extracción (rellenadas con 'Sin dato'),610
+10,tef mayor a los días del mes (marcadas),71
+11,Coordenadas con x/y intercambiadas (corregidas),67
+12,Profundidad 0 o > 10000 m (pasada a NaN en profundidad_corr),5695
+12,"Profundidad < 100 (posible unidad en km, marcada)",940

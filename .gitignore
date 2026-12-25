@@ -1,2 +1,4 @@
 data/raw/produccin-de-pozos-de-gas-y-petrleo-no-convencional.csv
 data/raw/modelos.xlsx
+/data/processed/produccion_bd.csv
+/data/processed/produccion_limpia.cs

@@ -1,0 +1,6 @@
+paso,descripcion,filas_afectadas
+2,Duplicados por actualización eliminados (se conserva la carga más reciente),20
+3,"Fechas con fin < inicio (marcadas, sin modificar)",37
+4,"Presión máxima > 30.000 psi (marcada, sin modificar)",7
+4,"Presión máxima > 30.000 psi (marcada, sin modificar)",7
+5,"Registros con arena total = 0 (marcados, sin modificar)",93
